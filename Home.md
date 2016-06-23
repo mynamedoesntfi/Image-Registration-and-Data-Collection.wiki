@@ -21,4 +21,4 @@ There are multiple prerequisites required for these scripts to function correctl
 
 ## Installation
 
-See [Installation]()
+See [[Installation|Installation]]
